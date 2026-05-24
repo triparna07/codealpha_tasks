@@ -4,14 +4,14 @@ int main() {
     float num1, num2, result;
     int choice;
 
-    // Input two numbers
+    
     printf("Enter first number: ");
     scanf("%f", &num1);
 
     printf("Enter second number: ");
     scanf("%f", &num2);
 
-    // Display menu
+    
     printf("\nChoose an operation:\n");
     printf("1. Addition\n");
     printf("2. Subtraction\n");
@@ -21,7 +21,7 @@ int main() {
     printf("Enter your choice (1-4): ");
     scanf("%d", &choice);
 
-    // Perform calculation
+    
     switch(choice) {
         case 1:
             result = num1 + num2;
